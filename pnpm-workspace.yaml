@@ -1,0 +1,5 @@
+ignoredBuiltDependencies:
+  - '@leifermendez/baileys'
+  - esbuild
+  - protobufjs
+  - sharp
